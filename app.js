@@ -7,6 +7,10 @@ const texts = [
 let t = 0, c = 0, del = false;
 let el = document.getElementById("text");
 
+// console.log(texts.length,texts[0].length);
+
+
+
 setInterval(() => {
     del ? c-- : c++;
     el.innerHTML = texts[t].slice(0, c);
@@ -15,4 +19,4 @@ setInterval(() => {
         del = false
         t = (t + 1) % texts.length
     }
-},120)
+}, 120)
